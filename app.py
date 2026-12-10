@@ -188,3 +188,35 @@ if total == 0:
 st.divider()
 
 st.caption("ATF AI Challenge | Python and Streamlit Project")
+
+import streamlit as st
+
+st.divider()
+
+st.title("ATF TODO APP - Practical Exercises")
+
+st.write("Follow these 13 exercises step by step.")
+
+exercises = [
+    "Open and inspect the application",
+    "Add a new task",
+    "Edit an existing task",
+    "Mark a task as completed",
+    "Filter or view tasks",
+    "Delete a test task",
+    "Check the GitHub repository",
+    "Check the published application",
+    "Test task saving after refresh",
+    "Prepare project screenshots",
+    "Explain the technology used",
+    "Practise your judge demonstration",
+    "Complete the final testing record"
+]
+
+for i, exercise in enumerate(exercises, 1):
+    st.subheader(f"Exercise {i}")
+    st.write(exercise)
+    st.checkbox(
+        f"Mark Exercise {i} as completed",
+        key=f"exercise_{i}"
+    )
