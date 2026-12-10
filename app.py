@@ -233,7 +233,7 @@ st.subheader("Download Exercise Guidelines")
 
 pdf_path = os.path.join(
     os.path.dirname(__file__),
-    "ATF_TODO_APP_Step_by_Step_Exercise_Guidelines.pdf"
+"ATF_TODO_APP_Step_by_Step_Exercise_Guidelines (1).pdf"
 )
 
 if os.path.isfile(pdf_path):
