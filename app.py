@@ -220,3 +220,17 @@ for i, exercise in enumerate(exercises, 1):
         f"Mark Exercise {i} as completed",
         key=f"exercise_{i}"
     )
+
+st.divider()
+
+st.subheader("Download Exercise Guidelines")
+
+pdf_path = "ATF_TODO_APP_Step_by_Step_Exercise_Guidelines.pdf"
+
+with open(pdf_path, "rb") as pdf_file:
+    st.download_button(
+        label="Download ATF Exercise Guidelines PDF",
+        data=pdf_file,
+        file_name="ATF_TODO_APP_Exercise_Guidelines.pdf",
+        mime="application/pdf"
+    )
