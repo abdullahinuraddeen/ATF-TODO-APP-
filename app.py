@@ -225,12 +225,25 @@ st.divider()
 
 st.subheader("Download Exercise Guidelines")
 
-pdf_path = "ATF_TODO_APP_Step_by_Step_Exercise_Guidelines.pdf"
 
-with open(pdf_path, "rb") as pdf_file:
-    st.download_button(
-        label="Download ATF Exercise Guidelines PDF",
-        data=pdf_file,
-        file_name="ATF_TODO_APP_Exercise_Guidelines.pdf",
-        mime="application/pdf"
-    )
+import os
+
+st.divider()
+st.subheader("Download Exercise Guidelines")
+
+pdf_path = os.path.join(
+    os.path.dirname(__file__),
+    "ATF_TODO_APP_Step_by_Step_Exercise_Guidelines.pdf"
+)
+
+if os.path.isfile(pdf_path):
+    with open(pdf_path, "rb") as pdf_file:
+        st.download_button(
+            label="Download ATF Exercise Guidelines PDF",
+            data=pdf_file,
+            file_name="ATF_TODO_APP_Exercise_Guidelines.pdf",
+            mime="application/pdf"
+        )
+else:
+    st.warning("PDF not found. Check that it is uploaded beside app.py.")
+
