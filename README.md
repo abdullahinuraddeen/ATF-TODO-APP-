@@ -104,7 +104,7 @@ https://github.com/abdullahinuraddeen/ATF-TODO-APP-
 
 Live Application:
 
-Insert your verified Streamlit application URL here.
+https://rnpzwqir6vbgzzwr2q59d4.streamlit.app
 
 13. Conclusion
 
